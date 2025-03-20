@@ -33,7 +33,7 @@ To successfully complete your project, you'll need to focus on several key areas
 <!--StartFragment--><html><head></head><body><p>Using a <strong>Test-Driven Development (TDD) approach</strong> for your BST-based project requires a structured workflow where tests guide your implementation. Follow these steps:</p>
 <hr>
 <h3><strong>1. Define Requirements and Plan Test Cases</strong></h3>
-<h3><strong>Understand the Functional Requirements</strong></h3>
+<h4><strong>Understand the Functional Requirements</strong></h4>
 <ul>
 <li>Read a CSV file and load products into a BST.</li>
 <li>Search for a product by SKU.</li>
