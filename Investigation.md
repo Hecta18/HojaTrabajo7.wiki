@@ -3,14 +3,14 @@
 To successfully complete your project, you'll need to focus on several key areas:
 
 1. **Understanding Binary Search Trees (BST):**
-   - **Concept and Properties:** A BST is a type of binary tree where each node has at most two children. The left subtree of a node contains only nodes with keys less than the node's key, and the right subtree contains only nodes with keys greater than the node's key. This property facilitates efficient search, insertion, and deletion operations. citeturn0search0
+   - **Concept and Properties:** A BST is a type of binary tree where each node has at most two children. The left subtree of a node contains only nodes with keys less than the node's key, and the right subtree contains only nodes with keys greater than the node's key. This property facilitates efficient search, insertion, and deletion operations. 
 
 2. **Implementing a Generic BST in Java:**
    - **Node Structure:** Each node should contain the data and references to its left and right child nodes.
-   - **Core Operations:** Implement methods for insertion, search, and traversal (in-order, pre-order, post-order). These operations are fundamental for manipulating and accessing data within the BST. citeturn0search0
+   - **Core Operations:** Implement methods for insertion, search, and traversal (in-order, pre-order, post-order). These operations are fundamental for manipulating and accessing data within the BST. 
 
 3. **Utilizing TreeMap for Tree-Based Map Functionality:**
-   - **TreeMap Overview:** Java's `TreeMap` class implements the `NavigableMap` interface and is based on a Red-Black tree, a self-balancing BST. It maintains key-value pairs in ascending order of the keys, ensuring that operations like `get`, `put`, and `remove` have a time complexity of O(log n). citeturn0search1
+   - **TreeMap Overview:** Java's `TreeMap` class implements the `NavigableMap` interface and is based on a Red-Black tree, a self-balancing BST. It maintains key-value pairs in ascending order of the keys, ensuring that operations like `get`, `put`, and `remove` have a time complexity of O(log n). 
    - **Application in Your Project:** Using `TreeMap` can simplify the implementation of a map based on trees, as it inherently manages the sorting and balancing of the tree structure.
 
 4. **Reading and Parsing CSV Files in Java:**
