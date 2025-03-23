@@ -2,4 +2,6 @@
 
 Here you can check all the ingredients that made this project possible!
 
-- Investigation
+- Key Topics
+- Test-Driven Design
+- Github Actions
